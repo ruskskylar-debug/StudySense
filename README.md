@@ -2,7 +2,7 @@ StudySense
 
 AI-powered study system to help students study using their own course materials. The system focuses on identifying a student's weak areas and creating personalized study sessions.
 
-Students will be able to upload notes, PDFs, lecture materials, and other study documents. The AI will use these materials to answer questions and create study materials, including flashcards.
+Students will be able to upload notes, PDFs, lecture materials, and other study documents. The AI will use these materials to answer questions and create flashcards.
 
 Main features:
 - Upload course notes, PDFs, DOCX files, and text.
@@ -37,9 +37,12 @@ Students can also provide feedback on AI-generated answers by selecting Helpful,
 
 Future Goal:
 
-The long-term goal is to create a personalized AI tutor that does more than simply answer questions. The system should understand the student's course materials, track their study progress, identify weaknesses, and continuously adjust their study sessions to help them improve.
-
-Another goal is to use the feedback collected from students to better evaluate and improve AI-generated responses over time. This could eventually be used as a starting point for exploring Reinforcement Learning from Human Feedback (RLHF).
+*Due to the lack of space on the laptop currently being used, there are many things that could not be implemented quite yet*
+- AI learns to answer questions differently based on the feedback given to the AI Assistant
+- Fix any problems with the progress trackers (mainly the weekly tracker and progress written on each of the flashcard sets)
+- Include a login page, so each user's materials are saved to only their own account
+- Introduce a more recent AI model to help with answer and flashcard generation
+- Deployment
 
  How to use:
 
