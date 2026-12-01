@@ -41,7 +41,7 @@ The long-term goal is to create a personalized AI tutor that does more than simp
 
 Another goal is to use the feedback collected from students to better evaluate and improve AI-generated responses over time. This could eventually be used as a starting point for exploring Reinforcement Learning from Human Feedback (RLHF).
 
-## How to use:
+ How to use:
 
 git clone https://github.com/ruskskylar-debug/StudySense.git
 cd StudySense
@@ -51,12 +51,12 @@ python -m venv .venv
 
 Activate Environment:
 
-**Windows:**
+Windows:
 
 .venv\Scripts\activate
 
 
-**macOS:**
+macOS:
 
 source .venv/bin/activate
 
